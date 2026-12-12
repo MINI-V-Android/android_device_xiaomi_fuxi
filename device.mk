@@ -44,5 +44,8 @@ PRODUCT_PACKAGES += \
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH)
 
+# EyesOn camera input
+PRODUCT_PACKAGES += EyesOnInput
+
 # MINI-V Common Packages
 $(call inherit-product, vendor/mini-v/config/mini-v.mk)
