@@ -4,4 +4,9 @@
         <version>1</version>
         <fqname>IMiniVAiHal/default</fqname>
     </hal>
+    <hal format="aidl">
+        <name>vendor.miniv.ai.eyeson</name>
+        <version>1</version>
+        <fqname>IEyesOnHal/default</fqname>
+    </hal>
 </manifest>

@@ -46,6 +46,7 @@ PRODUCT_SOONG_NAMESPACES += \
 
 # EyesOn camera input
 PRODUCT_PACKAGES += EyesOnInput
+$(call inherit-product-if-exists, vendor/mini-v/ai/prebuilts/eyeson-runtime/product.mk)
 
 # MINI-V Common Packages
 $(call inherit-product, vendor/mini-v/config/mini-v.mk)
